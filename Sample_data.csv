@@ -1,0 +1,16 @@
+emp_id,name,dept,doj,sal,email
+101,Alice Johnson,Engineering,2021-03-15,85000,alice@example.com
+102,Bob Smith,Marketing,2020-07-22,62000,bob@example.com
+103,Carol White,HR,,54000,carol@example.com
+104,David Brown,Engineering,2019-11-01,91000,david@example.com
+105,Eva Green,Finance,2022-01-10,73000,
+106,Frank Lee,Marketing,2021-06-30,65000,frank@example.com
+107,Grace Kim,HR,2018-09-14,57000,grace@example.com
+108,Henry Adams,Engineering,,88000,henry@example.com
+109,Isla Turner,Finance,2023-02-28,76000,isla@example.com
+110,Jack Wilson,Marketing,2020-12-05,,jack@example.com
+111,Karen Hall,Engineering,2017-04-19,95000,karen@example.com
+112,Leo Martinez,HR,2022-08-11,52000,leo@example.com
+113,Mia Robinson,Finance,2021-10-03,78000,mia@example.com
+114,Nathan Clark,Engineering,2023-05-17,87000,
+115,Olivia Lewis,Marketing,2019-03-25,67000,olivia@example.com
